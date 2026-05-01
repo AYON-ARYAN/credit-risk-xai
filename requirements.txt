@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+shap
+streamlit
+category-encoders
+fairlearn
+joblib
+flask   # optional
+uvicorn # optional

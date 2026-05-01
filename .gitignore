@@ -1,0 +1,30 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Trained model artifacts (regenerable via train.py)
+*.joblib
+*.pkl
+*.h5
+models/*.joblib
+models/*.pkl
+
+# Data — keep sample, exclude bulk
+data/raw/large/
+data/processed/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Secrets
+.env
+.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
